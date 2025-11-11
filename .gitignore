@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+
+# Artifacts and logs
+artifacts/*.joblib
+artifacts/metadata.json
+artifacts/store.db
+artifacts/predictions.log.csv
+
+# IDE / tooling
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Docker
+*.log
